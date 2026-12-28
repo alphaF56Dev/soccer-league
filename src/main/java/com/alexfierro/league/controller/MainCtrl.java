@@ -3,6 +3,8 @@
  */
 package com.alexfierro.league.controller;
 
+import java.time.format.DateTimeFormatter;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 
@@ -18,6 +20,9 @@ import jakarta.servlet.http.HttpSession;
  */
 @Controller
 public class MainCtrl {
+	protected static final DateTimeFormatter DATE_FORMATTER =
+			DateTimeFormatter.ofPattern("dd/MM/yyyy");
+
 	protected UserAccess currentUser = new UserAccess();
 	
 	@Autowired
